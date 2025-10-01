@@ -1,0 +1,69 @@
+/* 1. Import Font - Added Medium (400) and Bold (700) for variety */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap');
+
+/* 2. Custom Properties (Variables) */
+:root {
+  --color-dark-bg: #1e2025;      /* Main background (slightly softer dark) */
+  --color-card-bg: #292d33;      /* Container background */
+  --color-accent: #6c5ce7;       /* A nice purple for highlights */
+  --color-text-primary: #f0f0f0; /* Near-white text */
+  --border-radius-lg: 12px;
+  --spacing-lg: 1.5rem;
+}
+
+/* 3. Universal Reset & Box Sizing */
+*,
+*::before,
+*::after {
+  /* Crucial for consistent layout calculations */
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 4. Body (Base Theme) */
+body {
+  background-color: var(--color-dark-bg);
+  /* Use a slightly different color for the body text to distinguish from the container */
+  color: var(--color-text-primary); 
+  font-family: 'Lato', sans-serif;
+  
+  /* Use flexbox to center content perfectly in the middle of the screen */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* Ensure it covers the whole screen height */
+  overflow: hidden;
+}
+
+/* 5. Main Application Container (.App) */
+.App {
+  /* Dynamic size but centered using the body flex properties */
+  width: 90vw;
+  max-width: 1200px; /* Cap the max width on very large screens */
+  height: 90vh;
+  
+  /* VISUAL IMPROVEMENTS */
+  background: var(--color-card-bg);
+  border-radius: var(--border-radius-lg);
+  box-shadow: 
+    0 4px 12px rgba(0, 0, 0, 0.4), /* Deeper shadow for lifting effect */
+    0 0 0 1px rgba(255, 255, 255, 0.05); /* Subtle white border for sharpness */
+  
+  /* Add padding inside the app container for content */
+  padding: var(--spacing-lg); 
+  
+  /* Add a subtle top border/glow */
+  border-top: 5px solid var(--color-accent);
+  
+  /* Allow internal content to scroll if it overflows the 90vh height */
+  overflow-y: auto; 
+  
+  /* Add smooth transition for any future changes (e.g., hover effects) */
+  transition: all 0.3s ease-in-out; 
+}
+
+/* Change the default text color back to the primary text color */
+* {
+    color: var(--color-text-primary); 
+}
