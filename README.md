@@ -87,19 +87,25 @@ npm start
 ## Folder Structure
 
 ```
-task-manager-app/
-├─ frontend/
-│  ├─ src/
-│  │  ├─ components/
-│  │  ├─ pages/
-│  │  └─ App.js
-│  └─ package.json
+task-management-app-master/
 ├─ backend/
 │  ├─ models/
+│  │  └─ task.js
 │  ├─ routes/
-│  ├─ server.js
-│  └─ package.json
-└─ README.md
+│  │  └─ tasks.js
+│  ├─ node_modules/
+│  ├─ .env
+│  ├─ package.json
+│  └─ package-lock.json
+├─ frontend/
+│  └─ task-manager-app/
+│     ├─ node_modules/
+│     ├─ public/
+│     ├─ src/
+│     ├─ package.json
+│     └─ package-lock.json
+└─ .gitignore
+
 ```
 
 ---
